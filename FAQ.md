@@ -5,29 +5,44 @@ back to sound. Enables users to create otherwise unachievable sound effects.
 ### Is Spectrum free?
 Yes it is.
 
-### How do I use the project?
-You need a Python environment (using Python 3 at least). Create a virtual environment and install dependencies with
-`pip`. Then you can run the examples and see how to use the project. More information available in [coming soon].
-
 ### Is the code cross-platform?
 The project consists of simple Python code, so yes it should be cross-platform.  
 **Development environment:** macOS High Sierra (10.13.6)  
 **Test environment:** Ubuntu (CircleCI image)
+**Python version:** 3.5.4
+
+### How do I use the project?
+You need a Python environment (using Python 3 at least).  
+Create a virtual environment and activate it:
+    
+    $ virtualenv -p python3 env
+    $ source env/bin/activate
+    
+Install `pipenv`, and install the project dependencies with it:  
+
+    (env)$ pip install pipenv
+    (env)$ pipenv install
+
+You can then run the examples and see how to use the project.
+
+    (env)$ python examples/window_comparison/main.py
+  
+More information available in **[coming soon]**.
 
 ### Can I contribute?
 Of course! Please do not hesitate to file an issue or to submit a pull request.
 
-### Who are you?
+### Who is the author?
 I'm François, 22, an undergraduate computer science student. I listen to unfathomable amounts of music and sometimes
 make my own [here](https://soundcloud.com/iamdeqyra).
 
 ### What did you make Spectrum for?
-I once saw this [nice video](https://www.youtube.com/watch?v=0PrIO5tweeo). The software shown in here is Max, a visual
-programming language which focuses on sound and audio processing. I found it fascinating and, for various reasons, I
-wanted to make my own version of the software. I intend to use the sounds made by Spectrum in my own compositions.
+I once saw this [nice video](https://www.youtube.com/watch?v=0PrIO5tweeo). The software shown in here is run in Max/MSP,
+a visual programming language which focuses on audio processing. I found it fascinating and, for various reasons, I
+wanted to try and make my own version of the software.  
+I would also like to see if I would somehow be able to use sounds made by Spectrum in my own compositions.
 
-### What were you listening to while writing Spectrum?
-A variety of genres which I've liked for a long time or which resonated with my vibe at the moment:
+**Spectrum was developed while listening to the following genres** _(non-exhaustive list)_:
 - Dub (and psychedelic dub)
 - All kinds of psytrance
 - Drum and bass, jungle and the likes
@@ -36,3 +51,4 @@ A variety of genres which I've liked for a long time or which resonated with my 
 - Hip-hop, rap
 - Psychedelic and progressive rock
 - Progressive metal, metalcore
+
