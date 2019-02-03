@@ -8,8 +8,8 @@ Yes it is.
 ### Is the code cross-platform?
 The project consists of simple Python code, so yes it should be cross-platform.  
 **Development environment:** macOS High Sierra (10.13.6)  
-**Test environment:** Ubuntu (CircleCI image)
-**Python version:** 3.5.4
+**Test environment:** Ubuntu (CircleCI image)  
+**Python version:** 3.5.4  
 
 ### How do I use the project?
 You need a Python environment (using Python 3 at least).  
