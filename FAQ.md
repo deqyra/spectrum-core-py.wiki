@@ -23,9 +23,9 @@ Install `pipenv`, and install the project dependencies with it:
     (env)$ pip install pipenv
     (env)$ pipenv install
 
-You can then run the examples and see how to use the project.
+You can then run the examples and see how to use the project. The following runs example `WindowComparison`:
 
-    (env)$ python examples/window_comparison/main.py
+    (env)$ python examples/window_comparison.py
   
 More information available in **[coming soon]**.
 
